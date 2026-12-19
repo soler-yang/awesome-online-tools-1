@@ -1055,6 +1055,14 @@
     "featured": false
   },
   {
+    "name": "Tattoo Stencil Online",
+    "url": "https://tattoostencilonline.com/",
+    "description": "Generate calibrated A4 and US Letter thermal tattoo stencil PDF sheets from uploaded artwork locally in your browser without signup.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
